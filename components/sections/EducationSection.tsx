@@ -11,7 +11,7 @@ const EDUCATION = [
     degree: "BTech — Computer Science & Engineering",
     institution: "Graphic Era University",
     location: "Dehradun, Uttarakhand",
-    period: "2022 — 2026",
+    period: "2025 — 2029",
     status: "Ongoing",
     description:
       "Core curriculum covering Data Structures, Algorithms, Operating Systems, Database Management, Computer Networks, and Software Engineering. Active in coding clubs and hackathons.",
@@ -23,7 +23,7 @@ const EDUCATION = [
     degree: "BS — Data Science & Applications",
     institution: "IIT Madras (Online)",
     location: "Chennai, Tamil Nadu",
-    period: "2023 — 2027",
+    period: "2025 — 2029",
     status: "Ongoing",
     description:
       "Rigorous program from India's top technical institution covering Statistics, Machine Learning, Deep Learning, Business Analytics, and programming for data-intensive applications.",
